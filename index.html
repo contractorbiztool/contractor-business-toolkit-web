@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contractor Business Toolkit</title>
+<meta name="description" content="Contractor calculators, tender alerts, project tools and resources.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="#home">Contractor <span>Business Toolkit</span></a><button id="menu">☰</button><nav id="navlinks"><a href="#tools">Tools</a><a href="#tenders">Tenders</a><a href="#app">App</a><a href="#updates">Updates</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section id="home" class="hero"><div><p class="eyebrow">BUILD • MANAGE • GROW</p><h1>Your contractor business, in one toolkit.</h1><p>Practical calculators, tender alerts and business tools for contractors — on web and Android.</p><div class="actions"><a class="btn primary" href="#tools">Open Free Tools</a><a class="btn" href="#app">Get the App</a></div></div><div class="hero-card"><strong>Website V1</strong><span>Free contractor tools</span><span>Pakistan tender alerts</span><span>Android companion app</span><span>More updates coming</span></div></section>
+<div class="ad-slot">Future website ad placement</div>
+<section id="tools"><p class="eyebrow">FREE TOOLS</p><h2>Contractor Calculators</h2><div class="grid">
+<div class="card"><h3>Brick Calculator</h3><label>Wall length (ft)<input id="bl" type="number" min="0" step="any"></label><label>Wall height (ft)<input id="bh" type="number" min="0" step="any"></label><label>Wall thickness<select id="bt"><option value="0.5">4.5 inch</option><option value="1">9 inch</option></select></label><button onclick="brickCalc()">Calculate</button><p id="brickResult" class="result">Enter dimensions.</p></div>
+<div class="card"><h3>Concrete Calculator</h3><label>Length (ft)<input id="cl" type="number" min="0" step="any"></label><label>Width (ft)<input id="cw" type="number" min="0" step="any"></label><label>Depth (inch)<input id="cd" type="number" min="0" step="any"></label><button onclick="concreteCalc()">Calculate</button><p id="concreteResult" class="result">Enter dimensions.</p></div>
+<div class="card"><h3>Paint Calculator</h3><label>Area (sq ft)<input id="pa" type="number" min="0" step="any"></label><label>Coats<input id="pc" type="number" value="2" min="1"></label><button onclick="paintCalc()">Calculate</button><p id="paintResult" class="result">Approx. coverage: 350 sq ft/gallon/coat.</p></div>
+<div class="card"><h3>Steel Weight</h3><label>Diameter (mm)<input id="sd" type="number" min="0" step="any"></label><label>Total length (m)<input id="sl" type="number" min="0" step="any"></label><button onclick="steelCalc()">Calculate</button><p id="steelResult" class="result">Formula: d²/162 kg/m.</p></div>
+</div></section>
+<section id="tenders" class="split"><div><p class="eyebrow">TENDER ALERTS</p><h2>New Tenders</h2><p>Pakistan tender alerts are part of the Contractor Business Toolkit ecosystem. Website tender feed and advanced Category + Region + Keyword preferences are planned as staged updates.</p><a class="btn primary" href="#updates">View roadmap</a></div><div class="panel"><h3>Planned Tender Experience</h3><p>✓ New tender feed</p><p>✓ Source links</p><p>✓ Closing dates</p><p>Coming: filters, preferences and more countries.</p></div></section>
+<div class="ad-slot">Future website ad placement</div>
+<section id="app" class="split"><div><p class="eyebrow">ANDROID APP</p><h2>Work on the go.</h2><p>The Android app brings contractor business tools, reports, ledger features and tender notifications to your phone.</p><span class="badge">Release 1.0 prepared</span></div><div class="panel"><h3>Google Play</h3><p>The official Play Store link will appear here after publishing.</p><button disabled>Coming to Google Play</button></div></section>
+<section id="updates"><p class="eyebrow">WHAT'S NEW</p><h2>Product Updates</h2><div class="timeline"><article><b>Website V1</b><span>Home, calculators, tenders, app information, legal and support pages.</span></article><article><b>Next</b><span>Play Store launch and continued App + Web updates.</span></article><article><b>Later</b><span>Tender V4, monetization, PRO, cloud sync and multi-country expansion.</span></article></div></section>
+<section id="legal" class="grid legal"><article class="card"><h3>Privacy Policy</h3><p>This initial website does not intentionally collect contractor business records. Future account, analytics, advertising and cloud features will be documented here before activation.</p></article><article class="card"><h3>Terms</h3><p>Calculators provide estimates only. Users should verify quantities, costs, tender requirements and professional decisions independently.</p></article></section>
+<section id="contact" class="contact"><p class="eyebrow">SUPPORT</p><h2>Contact & Support</h2><p>Support email and official social links will be added before public launch.</p></section>
+</main>
+<footer><span>© <span id="year"></span> Contractor Business Toolkit</span><span>Built for contractors.</span></footer>
+<script src="app.js"></script>
+</body></html>
